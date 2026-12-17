@@ -1,0 +1,1 @@
+# kynex24-shorts-style
